@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Фільми</title>
+<style>
+body { font-family: Arial; text-align: center; }
+table { width: 90%; margin: auto; border-collapse: collapse; }
+td, th { border: 2px dashed black; padding: 15px; }
+img { width: 150px; }
+a { color: purple; font-size: 18px; }
+</style>
+</head>
+<body>
+
+<h1>Фільми</h1>
+
+<table>
+<tr>
+<th>Зображення</th>
+<th>Посилання</th>
+<th>Саундтрек</th>
+</tr>
+
+<tr>
+<td><img src="shrek.jpg"></td>
+<td><a href="https://uk.wikipedia.org/wiki/Шрек">Інформація</a></td>
+<td><audio controls><source src="Smash Mouth - All Star"></audio></td>
+</tr>
+
+<tr>
+<td><img src="indiana.jpg"></td>
+<td><a href="https://uk.wikipedia.org/wiki/Індіана_Джонс">Інформація</a></td>
+<td><audio controls><source src="John_Williams_-_Indiana_Jones"></audio></td>
+</tr>
+
+<tr>
+<td><img src="pirates.jpg"></td>
+<td><a href="https://uk.wikipedia.org/wiki/Пірати_Карибського_моря">Інформація</a></td>
+<td><audio controls><source src="Hans_Zimmer_-_He_s_A_Pirate_Part_II"></audio></td>
+</tr>
+
+<tr>
+<td><img src="wednesday.jpg"></td>
+<td><a href="https://uk.wikipedia.org/wiki/Wednesday">Інформація</a></td>
+<td><audio controls><source src="Danny_Elfman_-_Wednesday_Main_Titles"></audio></td>
+</tr>
+
+<tr>
+<td><img src="deathnote.jpg"></td>
+<td><a href="https://uk.wikipedia.org/wiki/Death_Note">Інформація</a></td>
+<td><audio controls><source src="Death_Note_-_L_theme"></audio></td>
+</tr>
+
+<tr>
+<td><img src="dragon.jpg"></td>
+<td><a href="https://uk.wikipedia.org/wiki/Як_приборкати_дракона">Інформація</a></td>
+<td><audio controls><source src="Test Drive (From How To Train Your Dragon Music From The Motion Picture)"></audio></td>
+</tr>
+
+</table>
+
+</body>
+</html>
